@@ -40,6 +40,15 @@ A fan upload alone is not a confident match. A compilation with no confirmed dat
 
 Work to a finished catalogue without asking. A full completion order is a standing order to add, edit and publish every confident item.
 
+Standing permissions. Invoking this skill grants them. They also apply to every subagent this skill starts:
+
+- **Add what is very confidently true.** This covers streaming links, video links, credits, artist info, biography, social links and every other catalogue field. Do not ask first.
+- **Skip what is questionable.** Do not write it. List it in the report and the Notion log with the reason.
+- **Use Jev for close calls.** Use `jev_decide`, `jev_verify` or `jev_compare` to settle an unclear match. Write the item only when Jev and the sources agree it is confident. Otherwise skip and report it.
+- **Run to published by default.** The run is not done until the songs and albums are published. Do not stop at drafts.
+- **Publish what is complete.** Publish each song and album that you judge complete: confident links, credits where sources confirm them, artwork, and a correct date. Hold back an incomplete item and list its gaps.
+- These permissions never cover merge, trash, delete or a same-name artist split. Those still need the user.
+
 - Do not ask before routine choices. Pick the source order in this skill and state what you picked.
 - Ask only when you really do not know: two plausible artists share a name, two recordings fit equally, a credit may belong to another person, or the only way forward is a merge, trash or delete.
 - Skip an unclear item, write it in the Notion log with the reason, and continue. Do not stop the run for it.
@@ -77,6 +86,7 @@ Verify every claim before you write it. A research report from another model can
 
 ### Cheaper models for research
 
+- **Standing delegation order:** invoking this skill is an explicit user request to delegate. Do not wait for the words "spawn" or "delegate". This covers research agents here and writer agents in section 8. Global limits still apply: Sonnet 5.5 or higher, never Haiku, at most six active agents.
 - Send read-only research to a lower-cost model, for example DeepSeek flash, or a Sonnet 5.5 explorer. Do not use Haiku.
 - One agent per artist, or per era for a large artist. Give it the artist id and the catalogue gaps from section 1.
 - Tell it: read-only, no database writes, no repo edits, write the report to `/tmp/discog/<artist>-research.md`.
@@ -184,7 +194,7 @@ Do this in the same run, before you report. Never report before the Notion page 
 
 ## 8. Many artists at once
 
-Use this only when the user asks to delegate or orchestrate.
+Use this whenever the run has more than one artist. The standing delegation order in section 2 is the user's request to delegate.
 
 1. **Research**: one read-only agent per artist on a lower-cost model, for example DeepSeek flash (see "Cheaper models for research"). It writes `/tmp/discog/<artist>-research.md`. It writes no database and no repo file. For a very large artist, split by era.
 2. **Write**: one Sonnet 5.5 agent per artist, up to six at once. Each agent has its own artist, so no two agents touch one song or album.
