@@ -40,6 +40,13 @@ Sources, in this order:
 3. Wikidata, MusicBrainz.
 4. Reliable news: Berita Harian, Harian Metro, Kosmo, The Star, mStar. Two news sources are better than one.
 
+The RPM member list (PDF on https://www.rpm.my/performers/) is verification only:
+
+- Use it to confirm a stage name, a band membership or a main instrument that another source gives.
+- It may suggest a stage-name alias or a non-Latin name. Add it only when another source confirms it.
+- Never copy legal names, such as "bin", "binti", "A/L" or "A/P" names, or RPM member IDs into any field, alias or note. RPM publishes the list for identification only, under personal data protection rules.
+- Never set a field from RPM alone.
+
 ## 4. Social links
 
 Search for every platform: `instagram`, `facebook`, `tiktok`, `twitter` (X), `youtube`, `website`, `spotify`, `applemusic`.

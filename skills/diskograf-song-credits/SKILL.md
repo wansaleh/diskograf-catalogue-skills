@@ -41,6 +41,11 @@ return 'timeout';
    5. If it returns `timeout` twice, take one `snapshot`. Then report the problem to the user. Do not retry in a loop.
 2. **YouTube description.** It is in `youtube_data.description`. An official MV description often lists composer, lyricist, producer, MV director and label. A "Provided to YouTube by" description lists `Musician:` names without instruments.
 3. **Apple Music.** Checked 2026-11-06 in Yab, signed out: the web song page shows no credits. Do not rely on it. Use it for dates and track order.
+4. **RPM member list (verification only).** Recording Performers Malaysia publishes its local members as a PDF on https://www.rpm.my/performers/ ("View Local Members List"). It shows stage names, bands and roles, but no songs.
+   - Never add a credit from it. It cannot prove who played on a song.
+   - Use it only to check a name from another source: the correct stage name, the band, or the instrument.
+   - Never copy legal names or RPM member IDs into any Diskograf field or note.
+   - Its data has typos and shifted columns. Treat a mismatch as weak evidence.
 
 ## 3. Map roles
 
