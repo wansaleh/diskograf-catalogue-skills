@@ -8,7 +8,7 @@ description: Core Diskograf catalogue guide - entities, credit roles, access lev
 Read this before any catalogue task on diskograf.com.
 It covers what the site is, how to browse it, and how to edit the catalogue.
 
-Last verified: 2026-11-19.
+Last verified: 2026-12-11.
 
 ## Keep this file current
 
@@ -149,13 +149,13 @@ Load each `diskograf` tool schema with ToolSearch before its first call. Paramet
 |---|---|
 | Read songs | `search_songs`, `get_song`, `get_songs`, `list_pending_songs` |
 | Read artists | `search_artists`, `get_artist`, `artist_role_counts` |
-| Read others | `search_albums`, `get_album`, `search_labels`, `get_label`, `search_curated_lists`, `get_curated_list` |
+| Read others | `search_albums`, `get_album`, `search_labels`, `get_label`, `search_curated_lists`, `get_curated_list`, `get_top_songs` |
 | Lookups | `list_roles`, `list_genres`, `list_labels`, `catalogue_stats` |
 | Song intake | `prepare_song`, `create_song`, `update_song` |
 | Versions | `suggest_song_versions`, `add_song_versions` |
 | Streaming links | `audit_missing_links`, `suggest_streaming_links`, `audit_dead_links`, `audit_link_mismatch` |
 | YouTube | `youtube_artist_songs`, `official_mv_suggestion`, `set_official_mv`, `refresh_youtube`, `audit_video_quality`, `youtube_trending_candidates` |
-| Publishing | `publish_songs`, `unpublish_songs`, `set_album_status`, `set_curated_list_status` |
+| Publishing | `publish_songs`, `unpublish_songs`, `set_album_status`, `set_curated_list_status`, `set_private` |
 | Albums | `create_album`, `create_album_with_songs`, `update_album`, `set_album_songs`, `append_album_songs`, `set_album_artists`, `set_album_labels` |
 | Album research | `suggest_album_links`, `compare_album_tracklist` |
 | Curated lists | `create_curated_list`, `create_curated_list_with_songs`, `update_curated_list`, `set_curated_list_songs`, `append_curated_list_songs`, `set_curated_list_albums`, `reorder_curated_lists` |
@@ -167,6 +167,8 @@ Load each `diskograf` tool schema with ToolSearch before its first call. Paramet
 | Labels and taxonomy | `create_label`, `update_label`, `create_genre`, `update_genre`, `create_role`, `update_role` |
 | Maintenance | `set_song_lost`, `bulk_set_artist_gender`, `refresh_artwork_colors`, `append_internal_note` |
 | Discovery | `list_song_discovery`, `dismiss_song_discovery`, `set_youtube_trending_excluded` |
+| Feedback | `list_feedback`, `get_feedback`, `set_feedback_handled`, `release_artist_claim`, `send_email` |
+| Users | `search_users`, `flag_user`, `set_submit_ban`, `ban_user`. Same access as Backstage Users. Only a super token can ban or unban an admin or super. |
 | Song AI | `find_lyrics`, `suggest_credits`, `classify_song_videos`. Super only. |
 | Data quality | `artist_health`, `audit_alias_links`, `repair_alias_links`, `find_duplicate_artists`, `merge_facts`, `mark_not_duplicate`, `merge_artists`, `delete_empty_artists`, `recalc_artist_totals`, `rebuild_artist_roles` |
 | History and trash | `list_activities`, `entity_history`, `revert_song`, `recent_edits`, `list_trash`, `trash_entity`, `restore_from_trash`, `trash_artist`, `restore_artist`, `empty_trash` |
