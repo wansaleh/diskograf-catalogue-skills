@@ -8,7 +8,7 @@ description: Core Diskograf catalogue guide - entities, credit roles, access lev
 Read this before any catalogue task on diskograf.com.
 It covers what the site is, how to browse it, and how to edit the catalogue.
 
-Last verified: 2026-12-11.
+Last verified: 2026-12-16.
 
 ## Keep this file current
 
@@ -300,8 +300,14 @@ Load each `diskograf` tool schema with ToolSearch before its first call. Paramet
 3. Review the dry run. Confirm.
 - The Worker fetches the image and stores it in B2.
 - Size caps: album and list 5 MB, label 2 MB.
-- Label logos: prefer an SVG or a lossless WebP from the label's own site or YouTube channel.
-- `set_artwork` accepts JPEG, PNG, and WebP only. Ask a developer for SVG logos.
+- Label logos: follow `docs/label-logo-workflow.md` in diskograf-next, even for one label. Do not use `set_artwork` for a label logo.
+  1. Find the source and record it. Ask the user about historical marks.
+  2. Prepare a square canvas with about 5% padding. Finish with SVG or lossless WebP.
+  3. Upload to B2 as `labels/{id}-{sha256-prefix}.{ext}`.
+  4. Call `update_label` with `logo` set to that key. Dry run, then confirm.
+  5. Add the label to `assets/label-logos/manifest.json`.
+- A non-square logo gets cropped in the label tile, because the tile transform crops to a square.
+- `update_label` checks the key and the B2 object. It never uploads or deletes files. `clear: ["logo"]` removes the logo.
 
 ### Update an artist avatar
 
