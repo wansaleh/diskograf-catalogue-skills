@@ -86,8 +86,8 @@ Verify every claim before you write it. A research report from another model can
 
 ### Cheaper models for research
 
-- **Standing delegation order:** invoking this skill is an explicit user request to delegate. Do not wait for the words "spawn" or "delegate". This covers research agents here and writer agents in section 8. Global limits still apply: Sonnet 5.5 or higher, never Haiku, at most six active agents.
-- Send read-only research to a lower-cost model, for example DeepSeek flash, or a Sonnet 5.5 explorer. Do not use Haiku.
+- **Standing delegation order:** invoking this skill is an explicit user request to delegate. Do not wait for the words "spawn" or "delegate". This covers research agents here and writer agents in section 8. Global limits still apply: Sonnet 5.6 or higher, never Haiku, at most six active agents.
+- Send read-only research to a lower-cost model, for example DeepSeek flash, or a Sonnet 5.6 explorer. Do not use Haiku.
 - One agent per artist, or per era for a large artist. Give it the artist id and the catalogue gaps from section 1.
 - Tell it: read-only, no database writes, no repo edits, write the report to `/tmp/discog/<artist>-research.md`.
 - Ask for a table: title, release, date, store links, credits, cover URL, source URL. Ask it to mark each row verified or unverified.
@@ -197,7 +197,7 @@ Do this in the same run, before you report. Never report before the Notion page 
 Use this whenever the run has more than one artist. The standing delegation order in section 2 is the user's request to delegate.
 
 1. **Research**: one read-only agent per artist on a lower-cost model, for example DeepSeek flash (see "Cheaper models for research"). It writes `/tmp/discog/<artist>-research.md`. It writes no database and no repo file. For a very large artist, split by era.
-2. **Write**: one Sonnet 5.5 agent per artist, up to six at once. Each agent has its own artist, so no two agents touch one song or album.
+2. **Write**: one Sonnet 5.6 agent per artist, up to six at once. Each agent has its own artist, so no two agents touch one song or album.
 3. The writer brief must contain:
    - the artist name and id;
    - the research file, with the warning that it can contain errors;
