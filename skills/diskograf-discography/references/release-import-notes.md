@@ -44,7 +44,7 @@ Field notes from earlier album and EP imports. Read them with section 4 of `SKIL
 5. `set_album_status` published, then `get_album`.
 
 - Writers: credit only an exact single `search_artists` match. Skip "Traditional", "Unknown" and surname-only names.
-- Labels: read the ℗ line in the Topic description.
+- Labels: read the logo on the cover. The ℗ line in a Topic description can name the song publisher, not the label.
 - Song `data`: Spotify track link, Apple track link with `?i=`, and the three artwork sizes.
 - Do not change existing songs during an import. List fix candidates in the report.
 

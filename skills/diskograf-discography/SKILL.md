@@ -109,6 +109,7 @@ Match by title and duration, not by title only. Check `similar_songs` and versio
 ## 4. Add songs
 
 Album and EP imports: read `references/release-import-notes.md` first.
+A batch of old albums from one label: also read `references/label-batch.md`. `scripts/album_prep.py` collects the ids and credits of one album.
 
 For each missing song:
 
