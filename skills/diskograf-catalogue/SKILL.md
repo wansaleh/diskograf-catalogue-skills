@@ -340,7 +340,7 @@ For a full profile fill, use the `diskograf-artist-profile` skill.
 - Fields: name, prefix title, `is_group`, disambiguator, country, place, birth and death date and place, `show_age`, primary job, biodata, socials, `is_deceased`.
 - Socials: Instagram, X (`twitter`), TikTok, YouTube, Facebook, website, Spotify, Apple Music.
 - Always save both Spotify and Apple Music artist links when you fill artist info.
-- Dates use `YYYY-MM-DD`. Use `01` for unknown parts.
+- Dates use `YYYY-MM-DD`. Use only `YYYY` when the month or day is unknown. Never use `01` for an unknown month or day. This differs from song `released_at`, because artists have no `dateType`.
 - For groups, birth is formation and death is disbandment.
 - Linked aliases: `add_alias_artist_ids` or `remove_alias_artist_ids`. Links mirror to the other artist.
 - Text aliases: `add_aliases` or `remove_aliases`. They do not mirror.

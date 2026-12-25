@@ -31,7 +31,7 @@ Fill every empty field that a source confirms, and fix a wrong one:
 - `prefix_title`, for example Dato' or Datuk Seri.
 - Text aliases for real names and old spellings: `add_aliases`.
 
-Dates use `YYYY-MM-DD`, with `01` for unknown parts, as in `diskograf-catalogue`. Never invent a day or month.
+Dates use `YYYY-MM-DD` when a source gives the exact day. Use only `YYYY` when the month or day is unknown. Never use `01` for an unknown month or day.
 
 Sources, in this order:
 
