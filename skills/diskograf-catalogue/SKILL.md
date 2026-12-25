@@ -178,6 +178,8 @@ Load each `diskograf` tool schema with ToolSearch before its first call. Paramet
 
 - Super only: `find_duplicate_artists`, `merge_facts`, `merge_artists`, `mark_not_duplicate`, `trash_entity`, `restore_from_trash`, `empty_trash`, `trash_artist`, `restore_artist`, `delete_empty_artists`, `create_genre`, `update_genre`, `create_role`, `update_role`, `find_lyrics`, `suggest_credits`, `classify_song_videos`.
 - Ask a super user to run these for you.
+- Each connection has an access level, `edit` or `full`. These tools need `full`: `merge_artists`, `empty_trash`, `delete_empty_artists`, `bulk_trash_songs`, `ban_user`, `flag_user`, `set_submit_ban`, `release_artist_claim`, `send_email`, `search_users`, `create_role`, `update_role`.
+  - If one is missing from your tool list, stop and ask the owner to connect with Full access. Do not work around it.
 
 ### YouTube quota
 
